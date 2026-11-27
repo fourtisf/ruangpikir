@@ -17,18 +17,18 @@ from base import (clamp, lerp, prog, eo, ei, eio, bo, bump, col, P, lg, rg, laye
 VIOLET, YELLOW, INK, HL = '#B57BFF', '#FFD23F', '#0B0C1E', '#AEB6FF'
 
 # adegan (waktu animasi, DUR 42); tag tidak ditampilkan
-AN = [0.15, 5.6, 10.6, 15.6, 19.4, 25.0, 30.0, 32.4, 36.6]   # anchor animasi (diperbarui setelah suara jadi)
+AN = [0.15, 5.53, 10.17, 15.61, 19.59, 25.89, 30.69, 32.9, 36.6]   # anchor animasi (dari durasi suara, k 0.8457)
 b.GROUPS = [(0.0, AN[1], 'A'), (AN[1], AN[2], 'B'), (AN[2], AN[3], 'C'), (AN[3], AN[4], 'D'), (AN[4], AN[5], 'E'),
             (AN[5], AN[7], 'F'), (AN[7], AN[8], 'G'), (AN[8], 42.0, 'J')]
-PHRASES = [(0.15, 'Kamu [ngantuk] jam dua siang,'), (1.9, 'terus [tidur sejam]?'), (3.75, 'Bangun-bangun,'), (4.3, 'malah tambah [pusing].'),
-           (5.6, 'Tahun [2006],'), (6.6, '[Amber Brooks] dan [Leon Lack]'), (8.4, 'nguji [24 orang] yang kurang tidur.'),
-           (10.6, 'Mereka tidur siang dengan durasi beda-beda:'), (12.7, '[5], [10], [20],'), (14.0, 'atau [30 menit].'),
-           (15.6, 'Yang [30 menit],'), (16.6, 'bangun-bangun malah [pusing dulu],'), (18.2, 'kayak [setengah sadar].'),
-           (19.4, 'Yang [5 menit],'), (20.3, 'hampir [nggak ngaruh].'), (21.8, 'Tapi ada [satu durasi],'), (23.0, 'yang langsung bikin segar sampai [2,5 jam].'),
-           (25.0, 'Jadi pas [ngantuk siang],'), (26.4, 'jangan tidur [kelamaan].'), (28.0, 'Coba ini.'),
-           (30.0, '[Tidur siang],'), (30.9, 'cukup [10 menit].'),
-           (32.4, 'Kirim ke temanmu yang tiap habis makan siang,'), (34.8, 'langsung [tumbang].'),
-           (36.6, 'Follow [Ruang Pikir],'), (37.8, 'biar makin kenal [isi kepalamu].')]
+PHRASES = [(0.15, 'Kamu [ngantuk] jam dua siang,'), (2.07, 'terus [tidur sejam]?'), (3.08, 'Bangun-bangun,'), (3.79, 'malah tambah [pusing].'),
+           (5.53, 'Tahun [2006],'), (6.64, '[Amber Brooks] dan [Leon Lack]'), (7.96, 'nguji [24 orang] yang kurang tidur.'),
+           (10.17, 'Mereka tidur siang dengan [durasi beda-beda]:'), (12.28, '[5], [10], [20],'), (14.22, 'atau [30 menit].'),
+           (15.61, 'Yang [30 menit],'), (16.63, 'bangun-bangun malah [pusing dulu],'), (18.25, 'kayak [setengah sadar].'),
+           (19.59, 'Yang [5 menit],'), (20.44, 'hampir [nggak ngaruh].'), (21.44, 'Tapi ada [satu durasi],'), (22.97, 'yang langsung bikin segar sampai [2,5 jam].'),
+           (25.89, 'Jadi pas [ngantuk siang],'), (27.6, 'jangan tidur [kelamaan].'), (29.0, 'Coba ini.'),
+           (30.69, '[Tidur siang],'), (31.5, 'cukup [10 menit].'),
+           (32.9, 'Kirim ke temanmu yang tiap habis makan siang,'), (35.05, 'langsung [tumbang].'),
+           (36.6, 'Follow [Ruang Pikir],'), (37.74, 'biar makin kenal [isi kepalamu].')]
 b.CAPS = [(t, s, '') for t, s in PHRASES]          # dipakai base hanya untuk jadwal
 
 # ------------------------------------------------------------ chrome gaya sinematik
@@ -4662,26 +4662,26 @@ def gA(cv, t):
     studio(cv, 1.0, t, c=SUN, cone=310)
     push = lerp(1.08, 1.0, eo(prog(t, 0.0, 1.6)))
     cv.save(); cv.translate(540, 900); cv.scale(push, push); cv.translate(-540, -900)
-    spin = eio(prog(t, 2.0, 3.6))
+    spin = eio(prog(t, 2.1, 3.0))
     mm = lerp(50, 60, eio(prog(t, 0.0, 1.0))) + 60 * spin
     hh = 13 + mm / 60.0
-    cf = 1 - eo(prog(t, 3.95, 4.25))
+    cf = 1 - eo(prog(t, 3.65, 3.9))
     big_clock(cv, 840, 470, 105, cf, t, *wall_clock_ang(hh % 12, mm % 60), glow=0.4 + 0.6 * spin)
     mono(cv, '14.00' if spin < 0.5 else '15.00', 840, 610, 26, SUN, cf, sp=4)
-    slump = eio(prog(t, 1.9, 2.4)) * (1 - eio(prog(t, 3.75, 3.95)))
-    woke = eo(prog(t, 3.75, 4.0))
+    slump = eio(prog(t, 2.0, 2.45)) * (1 - eio(prog(t, 3.08, 3.28)))
+    woke = eo(prog(t, 3.08, 3.33))
     desk(cv, 430, 960, 560, 1.0)
     drowsy_hero(cv, 360, 1080, 320, 1.0, t, nod=(1 - slump) * (1 - woke), slump=slump, mood='worried', glow=0.4, gc=CORAL if woke > 0.5 else SUN)
     laptop(cv, 560, 915, 200, 1.0, t, glow=0.4, text='LAPORAN')
     if slump > 0.6: zzz(cv, 420, 780, slump, t)
     if woke > 0:
-        shake = 6 * bump(prog(t, 3.75, 4.2)) * math.sin(t * 70)
+        shake = 6 * bump(prog(t, 3.08, 3.5)) * math.sin(t * 70)
         dizzy(cv, 360 + shake, 700, 150, woke, t)
     v = lerp(0.55, 0.12, eio(prog(t, 0.2, 1.8))) * (1 - spin) + 0.1 * spin
-    fade = 1 - eo(prog(t, 3.95, 4.25))
+    fade = 1 - eo(prog(t, 3.65, 3.9))
     battery3d(cv, 200, 470, 180, v, fade, t, warn=1.0 if v < 0.25 else 0.0, label=True, glow=0.5)
     cv.restore()
-    if t > 4.0: stamp(cv, 'MALAH PUSING', 540, 520, 76, t, 4.0, c=CORAL, rot=-6)
+    if t > 3.9: stamp(cv, 'MALAH PUSING', 540, 520, 76, t, 3.9, c=CORAL, rot=-6)
 
 # ------------------------------------------------------------ B: 2006 Amber Brooks & Leon Lack nguji 24 orang yang kurang tidur (AN1 - AN2)
 def gB(cv, t):
@@ -4705,9 +4705,9 @@ PODS = [('5 MENIT', 290, 560, UI_BLUE), ('10 MENIT', 790, 560, UI_MINT), ('20 ME
 def gC(cv, t):
     a0 = eo(prog(t, AN[2], AN[2] + 0.35))
     studio(cv, a0, t, c=ACC, cone=320)
-    seg = (AN[3] - AN[2]) * 0.6
     for k, (lab, x, y, c) in enumerate(PODS):
-        q = eo(prog(t, AN[2] + 1.2 + k * seg / 4, AN[2] + 1.55 + k * seg / 4))
+        t0 = (12.28, 12.88, 13.49, 14.22)[k]
+        q = eo(prog(t, t0, t0 + 0.35))
         nap_pod(cv, x, y, 440, a0 * q, t + k, None, lab, c=c, glow=0.3 * q)
     mono(cv, 'TIDUR SIANG JAM 3', 540, 330, 24, SUN, a0 * eo(prog(t, AN[2] + 0.2, AN[2] + 0.6)), sp=5)
 
@@ -4720,27 +4720,27 @@ def gD(cv, t):
     if wa > 0:
         hero(cv, 540, 1080, 300, 'worried', a0 * wa, t, glow=0.4, gc=CORAL)
         dizzy(cv, 540, 800, 160, a0 * wa, t)
-    sa = eo(prog(t, AN[3] + 2.0, AN[3] + 2.3))
+    sa = eo(prog(t, AN[3] + 2.64, AN[3] + 2.94))
     if sa > 0: chip(cv, 'SETENGAH SADAR', 540, 1125, a0 * sa, size=26, fg='#FFFFFF', bgc=CORAL, edge=CORAL)
 
 # ------------------------------------------------------------ E: 5 menit hampir nggak ngaruh; ada satu durasi yang bikin segar sampai 2,5 jam (AN4 - AN5)
 def gE(cv, t):
     a0 = eo(prog(t, AN[4], AN[4] + 0.35))
-    m = eio(prog(t, AN[4] + 2.6, AN[4] + 3.1))
+    m = eio(prog(t, AN[4] + 1.85, AN[4] + 2.35))
     studio(cv, a0, t, c=mixc(UI_BLUE, GOLD, m), cone=300)
     fa = a0 * (1 - m)
     if fa > 0:
         nap_pod(cv, 540, 560, 500, fa, t, None, '5 MENIT', c=UI_BLUE, glow=0.3, sleep=1.0 - eo(prog(t, AN[4] + 0.6, AN[4] + 0.9)))
         hero(cv, 360, 1080, 280, 'worried', fa * eo(prog(t, AN[4] + 0.7, AN[4] + 1.0)), t, glow=0.3, gc=UI_BLUE)
         battery3d(cv, 760, 920, 200, lerp(0.15, 0.22, eo(prog(t, AN[4] + 0.9, AN[4] + 1.6))), fa, t, warn=1.0, glow=0.4)
-        ha = eo(prog(t, AN[4] + 1.3, AN[4] + 1.6))
+        ha = eo(prog(t, AN[4] + 0.85, AN[4] + 1.15))
         if ha > 0: chip(cv, 'HAMPIR NGGAK NGARUH', 540, 1125, fa * ha, size=26, fg=INK, bgc=UI_BLUE, edge=UI_BLUE)
     if m > 0:
-        nap_pod(cv, 540, 560, 520, a0 * m, t, None, '??:??', c=GOLD, glow=0.6, blur=1.0, sleep=1.0 - eo(prog(t, AN[4] + 3.6, AN[4] + 4.0)))
-        up = eo(prog(t, AN[4] + 3.7, AN[4] + 4.1))
+        nap_pod(cv, 540, 560, 520, a0 * m, t, None, '??:??', c=GOLD, glow=0.6, blur=1.0, sleep=1.0 - eo(prog(t, AN[4] + 3.3, AN[4] + 3.7)))
+        up = eo(prog(t, AN[4] + 3.4, AN[4] + 3.8))
         hero(cv, 360, 1080, 290, 'happy', a0 * m * up, t, glow=0.6, gc=GOLD)
-        battery3d(cv, 760, 920, 200, lerp(0.15, 1.0, eio(prog(t, AN[4] + 3.8, AN[4] + 4.8))), a0 * m, t, charging=1.0, glow=0.7)
-        ga = eo(prog(t, AN[4] + 4.4, AN[4] + 4.7))
+        battery3d(cv, 760, 920, 200, lerp(0.15, 1.0, eio(prog(t, AN[4] + 3.5, AN[4] + 4.5))), a0 * m, t, charging=1.0, glow=0.7)
+        ga = eo(prog(t, AN[4] + 4.6, AN[4] + 4.9))
         if ga > 0: chip(cv, 'SEGAR SAMPAI ±2,5 JAM', 540, 1125, a0 * m * ga, size=26, fg=INK, bgc=GOLD, edge=GOLD)
 
 # ------------------------------------------------------------ F: jangan tidur kelamaan; coba: "Tidur siang, cukup 10 menit." (AN5 - AN7)
@@ -4748,14 +4748,14 @@ def gF(cv, t):
     a0 = eo(prog(t, AN[5], AN[5] + 0.35))
     rv = eio(prog(t, AN[6], AN[6] + 0.55))
     studio(cv, a0, t, c=mixc(SUN, UI_MINT, rv), cone=290)
-    pa = a0 * (1 - eo(prog(t, AN[5] + 2.6, AN[5] + 2.85)))
+    pa = a0 * (1 - eo(prog(t, AN[5] + 2.75, AN[5] + 3.0)))
     if pa > 0:
         big_clock(cv, 540, 820, 170, pa, t, *wall_clock_ang(3, (t * 120) % 60), glow=0.3)
         mono(cv, '1 JAM', 540, 1030, 26, CORAL, pa, sp=4)
-        xa = prog(t, AN[5] + 1.2, AN[5] + 1.5)
+        xa = prog(t, AN[5] + 1.71, AN[5] + 2.0)
         if xa > 0: cross(cv, 540, 820, 190, pa, CORAL, d=xa)
-        if t > AN[5] + 1.2: stamp(cv, 'JANGAN KELAMAAN', 540, 480, 66, t, AN[5] + 1.2, c=RED, rot=-6, a=pa)
-    ca = eo(prog(t, AN[5] + 2.85, AN[5] + 3.3))
+        if t > AN[5] + 1.71: stamp(cv, 'JANGAN KELAMAAN', 540, 480, 66, t, AN[5] + 1.71, c=RED, rot=-6, a=pa)
+    ca = eo(prog(t, AN[5] + 3.0, AN[5] + 3.45))
     if ca <= 0: return
     cy = 470 + 6 * math.sin(t * 1.6)
     if rv > 0: rays(cv, 540, cy, 520, 0.3 * rv * a0, t, n=18, c=UI_MINT, spin=3)
@@ -4825,12 +4825,12 @@ def gJ(cv, t):
 b.DRAWERS = [gA, gB, gC, gD, gE, gF, gG, gJ]
 
 def build_sfx():
-    ev = [(0.0, 'whoosh'), (0.2, 'tick'), (0.6, 'tick'), (1.0, 'tick'), (1.9, 'swish'), (2.0, 'rise'), (3.75, 'boing'), (3.8, 'clunk'), (4.0, 'stamp'),
+    ev = [(0.0, 'whoosh'), (0.2, 'tick'), (0.6, 'tick'), (1.0, 'tick'), (2.07, 'swish'), (2.1, 'rise'), (3.08, 'boing'), (3.12, 'clunk'), (3.9, 'stamp'),
           (AN[1], 'whoosh'), (AN[1] + 0.06, 'card'), (AN[1] + 0.5, 'ding_soft'), (AN[1] + 2.4, 'swish'), (AN[1] + 2.6, 'pop'), (AN[1] + 3.3, 'pop'),
-          (AN[2], 'whoosh'), (AN[2] + 1.2, 'clunk'), (AN[2] + 1.95, 'clunk'), (AN[2] + 2.7, 'clunk'), (AN[2] + 3.45, 'clunk'),
-          (AN[3], 'whoosh'), (AN[3] + 0.8, 'boing'), (AN[3] + 1.0, 'fizz'), (AN[3] + 2.0, 'pop'),
-          (AN[4], 'whoosh'), (AN[4] + 0.6, 'tick'), (AN[4] + 1.3, 'chop'), (AN[4] + 2.6, 'swish'), (AN[4] + 3.7, 'rise'), (AN[4] + 4.4, 'shine'), (AN[4] + 4.45, 'ding'),
-          (AN[5], 'whoosh'), (AN[5] + 1.2, 'stamp'), (AN[5] + 2.85, 'card'), (AN[5] + 2.95, 'whoosh'), (AN[5] + 3.6, 'tick'), (AN[5] + 3.9, 'tick'), (AN[5] + 4.2, 'tick'),
+          (AN[2], 'whoosh'), (12.28, 'clunk'), (12.88, 'clunk'), (13.49, 'clunk'), (14.22, 'clunk'),
+          (AN[3], 'whoosh'), (AN[3] + 0.8, 'boing'), (AN[3] + 1.0, 'fizz'), (AN[3] + 2.64, 'pop'),
+          (AN[4], 'whoosh'), (AN[4] + 0.6, 'tick'), (AN[4] + 0.85, 'chop'), (AN[4] + 1.85, 'swish'), (AN[4] + 3.4, 'rise'), (AN[4] + 4.6, 'shine'), (AN[4] + 4.65, 'ding'),
+          (AN[5], 'whoosh'), (AN[5] + 1.71, 'stamp'), (AN[5] + 3.0, 'card'), (AN[5] + 3.1, 'whoosh'), (AN[5] + 3.6, 'tick'), (AN[5] + 3.9, 'tick'), (AN[5] + 4.2, 'tick'),
           (AN[6], 'shine'), (AN[6] + 0.03, 'ding'), (AN[6] + 1.9, 'ding_soft'), (AN[6] + 2.0, 'rise'),
           (AN[7], 'whoosh'), (AN[7] + 0.1, 'pop'), (AN[7] + 0.35, 'plip'), (AN[7] + 0.42, 'plip'), (AN[7] + 0.49, 'plip'), (AN[7] + 0.56, 'plip'), (AN[7] + 0.7, 'tick'), (AN[7] + 0.9, 'ding_soft'), (AN[7] + 1.0, 'whoosh'), (AN[7] + 1.6, 'boing'),
           (36.6, 'whoosh'), (36.75, 'boing'), (37.1, 'shine'), (37.35, 'pop')]

@@ -1,5 +1,22 @@
 [
  {
+  "no": 57,
+  "slug": "tidur-siang",
+  "title": "Tidur siang, kok bangun malah pusing?",
+  "topic": "Tidur",
+  "date": "2026-12-02",
+  "video": "ruang-pikir-ep57-tidur-siang.mp4",
+  "poster_time": 5.0,
+  "summary": "Tidur siang sejam, bangun-bangun malah pusing? Riset Brooks & Lack (2006): dari tidur siang 5, 10, 20, dan 30 menit, yang paling ampuh 10 menit. Yang 30 menit malah pusing dulu, yang 5 menit hampir nggak ngaruh.",
+  "body": [
+   "Ngantuk jam dua siang, terus tidur sejam? Bangun-bangun malah tambah pusing. Ternyata durasi tidur siang menentukan segar atau pusingnya.",
+   "Tahun 2006, Amber Brooks dan Leon Lack meneliti 24 orang yang malamnya hanya tidur sekitar 5 jam. Besok siangnya, mereka tidur siang selama 5, 10, 20, atau 30 menit (atau tidak tidur sama sekali), lalu diuji selama 3 jam.",
+   "Tidur 30 menit membuat peserta pusing dan kinerjanya turun dulu setelah bangun (sleep inertia), baru membaik belakangan. Tidur 5 menit hampir tidak berpengaruh. Tidur 10 menit paling efektif: kantuk dan lelah langsung berkurang, semangat dan kinerja naik, dan sebagian manfaatnya bertahan sampai sekitar 155 menit (±2,5 jam).",
+   "Jadi pas ngantuk siang, jangan tidur kelamaan: tidur siang cukup 10 menit. Karena 10 menit di riset ini adalah lama tertidur, pasang alarm sekitar 15 menit supaya ada waktu untuk terlelap (saran praktis). Catatan: sampelnya kecil dan pesertanya sengaja dibuat kurang tidur. Kirim ke temanmu yang tiap habis makan siang langsung tumbang."
+  ],
+  "source": "Brooks, A., & Lack, L. (2006). A brief afternoon nap following nocturnal sleep restriction: Which nap duration is most recuperative? Sleep, 29(6), 831–840. · Tietzel, A. J., & Lack, L. C. (2002). The recuperative value of brief and ultra-brief naps on alertness and cognitive performance. Journal of Sleep Research, 11(3), 213–218."
+ },
+ {
   "no": 49,
   "slug": "negur-tanpa-berantem",
   "title": "Mau negur, kok jadi berantem?",

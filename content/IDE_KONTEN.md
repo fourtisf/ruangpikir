@@ -124,7 +124,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
 - [ ] Mau diizinin? Tambahin satu kata: "karena" (Langer, Blank & Chanowitz 1978; jujur: untuk permintaan besar alasan kosong tidak membantu)
 - [ ] Lagu nempel di kepala terus? Kunyah permen karet (Beaman dkk. 2015, Quarterly Journal of Experimental Psychology: earworm berkurang)
 - [x] Lagi panik? Coba napas aneh: tarik 2x, buang panjang (cyclic sighing) — EP34, lihat `EP34_napas-aneh.md` (Balban, Spiegel, Huberman dkk. 2023, Cell Reports Medicine)
-- [ ] Ngantuk siang? Tidur 10 menit, bukan 1 jam (Brooks & Lack 2006, Sleep: 10 menit paling efektif, segar ±2,5 jam; 30 menit bikin pusing dulu)
+- [x] (EP57) Ngantuk siang? Tidur 10 menit, bukan 1 jam (Brooks & Lack 2006, Sleep: 10 menit paling efektif, segar ±2,5 jam; 30 menit bikin pusing dulu)
 - [ ] Masuk kamar, kok langsung lupa mau ngapain? Efek pintu (Radvansky dkk. 2011) + trik balik ke ruangan sebelumnya
 - [x] Nggak bisa tidur karena kepikiran besok? Tulis daftar tugas besok 5 menit — EP33, lihat `EP33_tulis-daftar-besok.md` (Scullin dkk. 2018: terlelap ±9 menit lebih cepat)
 - [ ] Mau kelihatan pintar? Tanya "menurut kamu gimana?" (Brooks, Gino & Schweitzer 2015)
@@ -165,7 +165,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
   - "Naik KRL, kok semua diem-dieman?" + Epley & Schroeder 2014 (*JEP: General*: penumpang kereta yang ngobrol dengan orang asing perjalanannya lebih menyenangkan dari dugaan; kita mengira orang sebelah nggak mau ngobrol) — seri ngobrol
   - "Hening pas ngobrol, kok langsung panik?" + Koudenburg, Postmes & Gordijn 2011 (*JESP*: jeda ±4 detik bikin merasa ditolak) + pertanyaan penyelamat disensor — seri kafe
 - [ ] Usulan 22 Nov 2026 (setelah EP53, rumus yang terbukti: trik + kalimat disensor + tokoh):
-  - **(rekomendasi)** "Ngantuk siang? Jangan tidur 1 jam. Coba 10 menit." + Brooks & Lack 2006 (*Sleep* 29(6), 24 orang kurang tidur: tidur siang 10 menit langsung segar ±2,5 jam; 30 menit bikin pusing dulu/sleep inertia; 5 menit hampir nggak ngaruh) + kalimat disensor "Pasang alarm 10 menit." — rumus EP13/EP53, kategori tidur (EP13 11,8K)
+  - [x] (EP57, lihat `EP57_tidur-siang.md`) **(rekomendasi)** "Ngantuk siang? Jangan tidur 1 jam. Coba 10 menit." + Brooks & Lack 2006 (*Sleep* 29(6), 24 orang kurang tidur: tidur siang 10 menit langsung segar ±2,5 jam; 30 menit bikin pusing dulu/sleep inertia; 5 menit hampir nggak ngaruh) + kalimat disensor "Pasang alarm 10 menit." — rumus EP13/EP53, kategori tidur (EP13 11,8K)
   - "Ganti pacar, kok tipenya sama terus?" + Park & MacDonald 2019 (*PNAS*, 332 orang dari panel 9 tahun di Jerman: kepribadian pacar baru mirip mantan menurut laporan pasangan itu sendiri) + lega: pelajaran hubungan lama bisa dibawa + "kirim ke temanmu yang mantannya mirip semua"
   - Musim UAS: "Belajar semalaman, kok besoknya lupa?" + Roediger & Karpicke 2006 (*Psychological Science*: seminggu kemudian yang menguji diri ingat ±61% vs baca ulang ±40%, padahal yang baca ulang lebih yakin) + kalimat disensor "Tutup bukunya, coba jelasin ulang."
   - Seri 36 pertanyaan 17 "Kenangan paling berharga kamu apa?" + Zhou dkk. 2012 (*Emotion*: mengingat kenangan nostalgia bikin badan terasa lebih hangat; cocok musim hujan) + "kirim ke orang yang ada di kenangan itu" — rumus EP39
