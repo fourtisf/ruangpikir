@@ -2,6 +2,8 @@
 
 Format judul: **"X, kok Y?"** atau pertanyaan yang memakai "kamu". Satu pertanyaan per video. Setiap ide wajib dicek ke riset aslinya sebelum diproduksi.
 
+> Catatan 27 Nov 2026: EP50–EP56 sudah selesai dan videonya sudah dikirim ke ALFA, tapi kode/suara/halaman web EP50–EP52 hilang saat kontainer sesi di-reset sebelum sempat di-push. Naskah & copywriting EP53–EP56 dipulihkan dari riwayat sesi.
+
 ## Seri 01 · Coba Tes Ini (interaktif)
 - [x] Tes otak 7 detik: sebutin warnanya, bukan tulisannya (efek Stroop) — EP02
 - [ ] Hitung berapa kali bolanya dioper (perhatian selektif, "gorila tak terlihat" — buat animasi sendiri, jangan pakai video aslinya)
@@ -105,7 +107,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
 - [x] Dia cuek, kok makin kepikiran? Ketidakpastian bikin makin tertarik — EP35, lihat `EP35_digantungin.md` (Whitchurch, Wilson & Gilbert 2011, Psychological Science)
 - [x] Suara Ibu, kok jadi nyebelin pas remaja? Otak "pindah channel" ke suara baru — EP31, lihat `EP31_suara-ibu.md` (Abrams dkk. 2022, Journal of Neuroscience)
 - [ ] Anak sulung galak, bungsu manja? Riset 20 ribu orang: urutan lahir tidak mengubah kepribadian (Rohrer, Egloff & Schmukle 2015, PNAS)
-- [ ] Kenapa kita paling gampang ketus ke Ibu? Kita berani menunjukkan emosi ke orang yang kita yakin tetap sayang (von Culin, Hirsch & Clark 2018) + kalimat "Maaf ya Bu, tadi aku capek, bukan karena Ibu"
+- [x] (EP54, lihat `EP54_jutek-ke-ibu.md`) Kenapa kita paling gampang ketus ke Ibu? Kita berani menunjukkan emosi ke orang yang kita yakin tetap sayang (von Culin, Hirsch & Clark 2018) + kalimat "Maaf ya Bu, tadi aku capek, bukan karena Ibu"
 - [ ] Bilang makasih ke orang tua kok canggung? Penerima jauh lebih senang & tidak secanggung dugaan (Kumar & Epley 2018) + kalimat "Makasih ya Bu, udah …"
 - [ ] Orang tua makin tua makin keras kepala? Cara mempertahankan rasa mandiri; kasih pilihan, bukan perintah (Heid, Zarit & Fingerman 2017, The Gerontologist)
 - [x] Makin dewasa, kok makin jauh dari orang tua? 3 alasan psikologis yang agak nyakitin — EP30, lihat `EP30_jauh-dari-orang-tua.md` (Fredrickson & Carstensen 1990; Birditt dkk. 2009; intergenerational stake, Giarrusso, Feng & Bengtson 2004)
@@ -116,7 +118,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
 - [x] Teman curhat, jangan bilang "yang sabar ya" / "gitu doang", bilang "wajar kamu ngerasa gitu" — EP27, lihat `EP27_wajar-kok.md` (Shenk & Fruzzetti 2011: respons yang memvalidasi menurunkan detak jantung & emosi negatif, respons yang meremehkan menaikkannya)
 - [x] (EP49, lihat `EP49_negur-tanpa-berantem.md`) Negur tanpa bikin marah: ganti "kamu selalu..." jadi "aku ngerasa..." (Rogers, Howieson & Neame 2018 PeerJ; Kubany dkk. 1992/1995: kalimat "kamu" dinilai paling memancing permusuhan; skenario)
 - [x] Minta masukan? Jangan tanya "ada feedback?", tanya "ada saran?" — EP28, lihat `EP28_ada-saran.md` (Yoon, Blunden, Kristal & Whillans; Management Science: diminta "saran" memberi 34% lebih banyak hal yang perlu diperbaiki & 56% lebih banyak cara memperbaikinya daripada diminta "feedback")
-- [ ] Lagi marah? Jangan pukul bantal / curhat sambil ngamuk. Coba napas pelan (meta-analisis Kjærvik & Bushman 2024, Clinical Psychology Review: 154 studi, 10.189 peserta; venting & aktivitas yang menaikkan detak jantung tidak meredakan marah, aktivitas yang menenangkan tubuh justru meredakan)
+- [x] (EP53, lihat `EP53_lagi-marah.md`) Lagi marah? Jangan pukul bantal / curhat sambil ngamuk. Coba napas pelan (meta-analisis Kjærvik & Bushman 2024, Clinical Psychology Review: 154 studi, 10.189 peserta; venting & aktivitas yang menaikkan detak jantung tidak meredakan marah, aktivitas yang menenangkan tubuh justru meredakan)
 - [ ] Berantem sama pasangan? Lihat dari mata orang ketiga yang netral (Finkel dkk. 2013, Psychological Science: 120 pasangan, 3 × 7 menit menulis, penurunan kepuasan pernikahan berhenti)
 - [x] Kerja kelompok, kok aku paling capek? Sebelum ngomel, sebutin dulu kerjaan yang lain — EP25, lihat `EP25_kerja-kelompok.md` (Schroeder, Caruso & Epley 2016: klaim kontribusi semua anggota dijumlah > 100%, makin besar kelompok makin parah; Caruso, Epley & Bazerman 2006: memikirkan kontribusi orang lain mengurangi klaim berlebih)
 - [ ] Mau diizinin? Tambahin satu kata: "karena" (Langer, Blank & Chanowitz 1978; jujur: untuk permintaan besar alasan kosong tidak membantu)
@@ -145,6 +147,29 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
 - [x] Rumahmu kebakaran, semua aman, ambil 1 barang. Apa? (pertanyaan 34 Aron + Kardas, Kumar & Epley 2022) — EP40, lihat `EP40_satu-barang.md`
 - [ ] Seri lanjutan format EP17 (36 pertanyaan Aron): 02 "Mau jadi terkenal? Terkenal karena apa?", 04 "Hari sempurna versi kamu kayak gimana?", 09 "Apa satu hal yang paling kamu syukuri?", 12 "Kalau besok bangun dengan satu kemampuan baru, kamu pilih apa?"
 - [x] (EP41, lihat `EP41_bola-kristal.md`) Bola kristal: "Kalau ada bola kristal yang bisa kasih tahu SATU kebenaran tentang dirimu, hidupmu, atau masa depanmu, kamu mau tahu apa?" (pertanyaan 13 Aron dkk. 1997) + plot twist riset: Gigerenzer & Garcia-Retamero 2017, Psychological Review — >2.000 orang dewasa (Jerman & Spanyol), 86–90% nggak mau tahu kejadian buruk di masa depan, cuma 1% yang konsisten mau tahu; alasannya takut menyesal (format EP39/EP40, lab hologram)
+- [ ] Usulan 24 Nov 2026 dari riset tren netizen Indonesia (laporan lengkap dikirim ke ALFA; data: Jakpat Gen Z 60% cemas masa depan, 57% tekanan uang; IDN 2025 70% Gen Z sering membandingkan diri [cek]; Litbang Kompas 2025 19,97% kesepian tiap minggu; slang 2026 "orang not yet", "CBL"; tema baru 2026: curhat ke AI):
+  - [x] (EP55, lihat `EP55_baca-ulang.md`) **(rekomendasi)** "Udah baca berkali-kali, kok pas ujian lupa?" + Roediger & Karpicke 2006 (setelah 2 hari/1 minggu yang menguji diri ingat lebih banyak; yang cuma baca ulang paling yakin) + meta-analisis Rowland 2014 (g = 0,50) + kalimat disensor "Tutup bukunya, jelasin ulang yang kamu ingat, baru cek." (diuji langsung) + "kirim ke grup kelasmu" — dua tokoh belajar di kafe; unggah sebelum UAS (26 Nov–5 Des); cek persentase per kelompok di teks penuh
+  - [x] (EP56, lihat `EP56_kenangan-hangat.md`) Seri 36 pertanyaan 17 "Hujan-hujan, kok jadi kangen masa lalu?" + Zhou dkk. 2012 (dingin memicu nostalgia, nostalgia bikin terasa hangat) — 7–13 Des
+  - "Tidur siang, kok bangun malah pusing?" + Brooks & Lack 2006 (10 menit langsung segar sampai ±155 menit; 30 menit pusing dulu) — cek dulu 10 menit = waktu terlelap atau berbaring
+  - Hari Ibu "Makasih ke Ibu, kok kerasa hambar?" + Algoe, Kurtz & Hilaire 2016 (terima kasih yang memuji si pemberi bikin merasa dipahami; sampel pasangan) + kalimat "Makasih ya Bu, Ibu tuh sabar banget sama aku." — 21 Des malam/22 Des pagi
+  - "Ditanya 'kapan nikah?', kok langsung bete?" + rencana jika-maka (Schweiger Gallo dkk. 2009; Sheeran dkk. 2024; bukti tidak langsung) — 23 Des
+  - "Hidup orang lain, kok kayaknya lebih rame?" + Deri, Davidai & Gilovich 2017 (11 studi, N = 3.293) + paradoks pertemanan (Hodas dkk. 2013) — 26–28 Des
+  - "Umur segini, kok belum jadi apa-apa?" (hook "orang not yet") + Sinatra dkk. 2016 (random impact rule) + Azoulay dkk. 2020 (pendiri startup tercepat rata-rata 45 th) — 29–30 Des
+  - "Resolusi tahun baru, kok gagal terus?" + Oscarsson dkk. 2020 (tujuan "mulai" 58,9% vs "berhenti" 47,1%) + rencana jika-maka — 31 Des/1 Jan
+  - Cadangan: ghosting (Telari, Pancani & Riva 2025; Park & Klein 2024), circle mengecil (Wrzus dkk. 2013; Hall 2018), istirahat tanpa HP (Kang & Kurtzberg 2019), Harbolnas (Whillans dkk. 2017), curhat ke AI (riset belum diverifikasi)
+  - Tahan: "Taruh HP di ruangan lain" (Ward 2017, gagal direplikasi); Brooks, Gino & Schweitzer 2015 (cek peran Gino)
+- [ ] Usulan 23 Nov 2026 (ide viral lainnya):
+  - [x] (EP54, lihat `EP54_jutek-ke-ibu.md`, "ketus" diganti "jutek") **(rekomendasi)** "Ke Ibu, kok paling gampang ketus?" + von Culin, Hirsch & Clark 2018 (*J. Social and Personal Relationships*: kita lebih berani menunjukkan emosi, termasuk kesal, ke orang yang kita yakin tetap peduli) + kalimat disensor "Maaf ya Bu, tadi aku capek, bukan karena Ibu." + "kirim ke Ibumu" — rumus EP24 + konten orang tua
+  - "Minta tolong lewat chat, kok dicuekin?" + Roghanizad & Bohns 2017 (*JESP*: minta langsung ±34× lebih banyak yang mau dibanding lewat email ke orang asing; kita mengira chat sama ampuhnya) + kalimat "Boleh minta tolong sebentar?" langsung
+  - "Umur segini, kok belum jadi apa-apa?" + Quoidbach, Gilbert & Wilson 2013 (*Science*, >19.000 orang 18–68 th: semua umur meremehkan seberapa banyak dirinya bakal berubah, end of history illusion; jujur: data laporan diri) + lega + "umur kamu berapa?"
+  - "Naik KRL, kok semua diem-dieman?" + Epley & Schroeder 2014 (*JEP: General*: penumpang kereta yang ngobrol dengan orang asing perjalanannya lebih menyenangkan dari dugaan; kita mengira orang sebelah nggak mau ngobrol) — seri ngobrol
+  - "Hening pas ngobrol, kok langsung panik?" + Koudenburg, Postmes & Gordijn 2011 (*JESP*: jeda ±4 detik bikin merasa ditolak) + pertanyaan penyelamat disensor — seri kafe
+- [ ] Usulan 22 Nov 2026 (setelah EP53, rumus yang terbukti: trik + kalimat disensor + tokoh):
+  - **(rekomendasi)** "Ngantuk siang? Jangan tidur 1 jam. Coba 10 menit." + Brooks & Lack 2006 (*Sleep* 29(6), 24 orang kurang tidur: tidur siang 10 menit langsung segar ±2,5 jam; 30 menit bikin pusing dulu/sleep inertia; 5 menit hampir nggak ngaruh) + kalimat disensor "Pasang alarm 10 menit." — rumus EP13/EP53, kategori tidur (EP13 11,8K)
+  - "Ganti pacar, kok tipenya sama terus?" + Park & MacDonald 2019 (*PNAS*, 332 orang dari panel 9 tahun di Jerman: kepribadian pacar baru mirip mantan menurut laporan pasangan itu sendiri) + lega: pelajaran hubungan lama bisa dibawa + "kirim ke temanmu yang mantannya mirip semua"
+  - Musim UAS: "Belajar semalaman, kok besoknya lupa?" + Roediger & Karpicke 2006 (*Psychological Science*: seminggu kemudian yang menguji diri ingat ±61% vs baca ulang ±40%, padahal yang baca ulang lebih yakin) + kalimat disensor "Tutup bukunya, coba jelasin ulang."
+  - Seri 36 pertanyaan 17 "Kenangan paling berharga kamu apa?" + Zhou dkk. 2012 (*Emotion*: mengingat kenangan nostalgia bikin badan terasa lebih hangat; cocok musim hujan) + "kirim ke orang yang ada di kenangan itu" — rumus EP39
+  - Hari Ibu 22 Des: "Lagi stres? Telepon Ibu, jangan cuma chat." + Seltzer dkk. 2010/2012 (anak perempuan 7–12 th: suara Ibu menurunkan hormon stres, chat tidak; jujur: sampel anak perempuan) + "kirim ke Ibumu"
 - [ ] Usulan 16–17 Nov 2026 (fokus viral, data akun: kafe + kalimat, kalimat disensor, pertanyaan komentar):
   - [x] (EP47) "Ngomongin orang, kok bikin cepat akrab?" + Bosson dkk. 2006 + Weaver & Bosson 2011; penutup "musuh bersama nggak harus orang" + "kirim ke partner ghibah-mu"
   - [x] (EP48, lihat `EP48_makasih-guru.md`) Hari Guru (upload 24–25 Nov): "Guru favoritmu, kok nggak pernah dikasih tahu?" + Kumar & Epley 2018 (Psychological Science: penerima surat terima kasih lebih senang & tidak secanggung dugaan pengirim) + kalimat disensor "Bu, makasih ya. Aku masih ingat waktu Ibu…" + "tag gurumu"
