@@ -4707,8 +4707,11 @@ def gC(cv, t):
     studio(cv, a0, t, c=ACC, cone=320)
     for k, (lab, x, y, c) in enumerate(PODS):
         t0 = (12.28, 12.88, 13.49, 14.22)[k]
-        q = eo(prog(t, t0, t0 + 0.35))
-        nap_pod(cv, x, y, 440, a0 * q, t + k, None, lab, c=c, glow=0.3 * q)
+        q = eo(prog(t, t0, t0 + 0.35)); base = eo(prog(t, AN[2] + 0.2 + k * 0.12, AN[2] + 0.6 + k * 0.12))
+        pop = 1 + 0.06 * bump(prog(t, t0, t0 + 0.4))
+        cv.save(); cv.translate(x, y); cv.scale(pop, pop); cv.translate(-x, -y)
+        nap_pod(cv, x, y, 440, a0 * base * lerp(0.35, 1.0, q), t + k, None, lab if q > 0.5 else '-- MENIT', c=mixc('#6A6E8E', c, q), glow=0.35 * q, sleep=q)
+        cv.restore()
     mono(cv, 'TIDUR SIANG JAM 3', 540, 330, 24, SUN, a0 * eo(prog(t, AN[2] + 0.2, AN[2] + 0.6)), sp=5)
 
 # ------------------------------------------------------------ D: yang 30 menit bangun malah pusing dulu, kayak setengah sadar (AN3 - AN4)
