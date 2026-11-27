@@ -2,7 +2,7 @@
 
 Format judul: **"X, kok Y?"** atau pertanyaan yang memakai "kamu". Satu pertanyaan per video. Setiap ide wajib dicek ke riset aslinya sebelum diproduksi.
 
-> Catatan 27 Nov 2026: EP50–EP56 sudah selesai dan videonya sudah dikirim ke ALFA, tapi kode/suara/halaman web EP50–EP52 hilang saat kontainer sesi di-reset sebelum sempat di-push. Naskah & copywriting EP53–EP56 dipulihkan dari riwayat sesi.
+> Catatan 27 Nov 2026: EP50–EP56 sudah selesai dan videonya sudah dikirim ke ALFA, tapi folder `video-engine/ep50…ep56`, suara, video di `videos/`, dan halaman web EP50–EP56 hilang saat kontainer sesi di-reset sebelum sempat di-push (GitHub saat itu menolak akses). Naskah & copywriting EP53–EP56 dipulihkan dari riwayat sesi; video bisa diunggah ulang ALFA ke `videos/` lalu halaman webnya dibangun lagi.
 
 ## Seri 01 · Coba Tes Ini (interaktif)
 - [x] Tes otak 7 detik: sebutin warnanya, bukan tulisannya (efek Stroop) — EP02
