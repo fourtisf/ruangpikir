@@ -66,6 +66,7 @@ export GEMINI_API_KEY=...            # hanya kalau mau generate suara baru
 ./ep48_makasih-guru/build.sh         # -> ep48_makasih-guru/ruang-pikir-ep48.mp4
 ./ep49_negur/build.sh                # -> ep49_negur/ruang-pikir-ep49.mp4
 ./ep57_tidur-siang/build.sh          # -> ep57_tidur-siang/ruang-pikir-ep57.mp4
+./ep58_kapan-nikah/build.sh          # -> ep58_kapan-nikah/ruang-pikir-ep58.mp4
 ```
 Suara sudah tersimpan di `vo/`. Tambah `--voice` untuk membuat ulang suaranya.
 
@@ -137,3 +138,4 @@ whoosh, swish, zoom, plop, pop, tick, chop, crack, fizz, fizz_soft, rise, sting,
 5. Tonton bagian awal: hook harus terbaca dalam 2 detik pertama.
 
 EP57 (tidur siang, "kantor siang + kapsul tidur kaca"): `desk()`, `drowsy_hero()`, `dizzy()`, `nap_pod()`, `wall_clock_ang()`; waktu adegan memakai daftar `AN`. Kunci Gemini lewat network secret (header `x-goog-api-key`); `gemini_tts.py` EP57 memakai nilai pengganti `DISUNTIK-OLEH-PROXY` kalau `.env` tidak ada.
+EP58 (kapan nikah, "meja makan keluarga + pertanyaan yang jatuh"): `dining_table()`, `fall_block()` (balok kata jatuh & memantul; mulai di waktu negatif supaya sudah terlihat di frame 0), `tense_label()`.

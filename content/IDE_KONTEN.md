@@ -152,7 +152,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
   - [x] (EP56, lihat `EP56_kenangan-hangat.md`) Seri 36 pertanyaan 17 "Hujan-hujan, kok jadi kangen masa lalu?" + Zhou dkk. 2012 (dingin memicu nostalgia, nostalgia bikin terasa hangat) — 7–13 Des
   - "Tidur siang, kok bangun malah pusing?" + Brooks & Lack 2006 (10 menit langsung segar sampai ±155 menit; 30 menit pusing dulu) — cek dulu 10 menit = waktu terlelap atau berbaring
   - Hari Ibu "Makasih ke Ibu, kok kerasa hambar?" + Algoe, Kurtz & Hilaire 2016 (terima kasih yang memuji si pemberi bikin merasa dipahami; sampel pasangan) + kalimat "Makasih ya Bu, Ibu tuh sabar banget sama aku." — 21 Des malam/22 Des pagi
-  - "Ditanya 'kapan nikah?', kok langsung bete?" + rencana jika-maka (Schweiger Gallo dkk. 2009; Sheeran dkk. 2024; bukti tidak langsung) — 23 Des
+  - [x] (EP58, lihat `EP58_kapan-nikah.md`) "Ditanya 'kapan nikah?', kok langsung bete?" + rencana jika-maka (Schweiger Gallo dkk. 2009; Sheeran dkk. 2024; bukti tidak langsung) — 23 Des
   - "Hidup orang lain, kok kayaknya lebih rame?" + Deri, Davidai & Gilovich 2017 (11 studi, N = 3.293) + paradoks pertemanan (Hodas dkk. 2013) — 26–28 Des
   - "Umur segini, kok belum jadi apa-apa?" (hook "orang not yet") + Sinatra dkk. 2016 (random impact rule) + Azoulay dkk. 2020 (pendiri startup tercepat rata-rata 45 th) — 29–30 Des
   - "Resolusi tahun baru, kok gagal terus?" + Oscarsson dkk. 2020 (tujuan "mulai" 58,9% vs "berhenti" 47,1%) + rencana jika-maka — 31 Des/1 Jan
