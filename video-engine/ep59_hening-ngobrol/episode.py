@@ -4768,11 +4768,13 @@ def gA(cv, t):
         if 0 < u < 1 or (k == 3 and 2.1 <= t < 2.95):
             countdown(cv, 4 - k, 540, 500, 210, 1.0 * (1 - eo(prog(t, 2.75, 2.95))) if k == 3 else 1.0, clamp(u))
             break
-    if t > 2.85: stamp(cv, 'DITOLAK?', 540, 520, 96, t, 2.85, c=CORAL, rot=-7)
+    sa = 1 - eo(prog(t, 4.1, 4.35))
+    if t > 2.85 and sa > 0: stamp(cv, 'DITOLAK?', 540, 520, 96, t, 2.85, c=CORAL, rot=-7, a=sa)
     ra = eo(prog(t, 4.28, 4.6))
     if ra > 0:
-        magnifier(cv, 860, 400, 60, ra)
-        chip(cv, 'ADA RISETNYA', 700, 400, ra, size=26, fg=INK, bgc=GOLD, edge=GOLD)
+        cv.save(); cv.translate(540, 500); s_ = lerp(0.7, 1, bo(ra)); cv.scale(s_, s_)
+        magnifier(cv, 200, -10, 70, ra)
+        chip(cv, 'ADA RISETNYA', -60, 0, ra, size=40, fg=INK, bgc=GOLD, edge=GOLD); cv.restore()
 
 # ------------------------------------------------------------ B: 2011 Namkje Koudenburg dkk. nunjukin video obrolan (AN1 - AN2)
 SCR = skia.Rect(170, 340, 910, 760)
