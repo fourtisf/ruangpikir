@@ -131,7 +131,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
 - [x] Mau dibantu lagi? Tambahin dua kata ini: "makasih banyak" — EP18, lihat `EP18_makasih-banyak.md` (Grant & Gino 2010, studi lapangan penggalang dana ±50% lebih banyak telepon; angka 66% vs 32% dari eksperimen yang dijalankan Gino TIDAK dipakai)
 - [ ] Mau negur tanpa bikin marah? Ganti satu kata: "kamu" jadi "aku" (Kubany dkk. 1992: pesan "kamu" yang menuduh memicu lebih banyak marah daripada pesan "aku")
 - [x] Mau disukai? Minta tolong hal kecil ke dia — EP19, lihat `EP19_minta-tolong.md` (efek Ben Franklin: Jecker & Landy 1969; replikasi Niiya 2016) — seri ngobrol, kafe
-- [ ] Hening 4 detik pas ngobrol, kok langsung panik? (Koudenburg, Postmes & Gordijn 2011: jeda ±4 detik bikin merasa ditolak) + trik: tanya lanjutan
+- [x] (EP59, lihat `EP59_hening-ngobrol.md`) Hening 4 detik pas ngobrol, kok langsung panik? (Koudenburg, Postmes & Gordijn 2011: jeda ±4 detik bikin merasa ditolak; Templeton dkk. 2022 PNAS: makin cepat saling nyahut makin nyambung) + pertanyaan cadangan disensor "Eh, akhir-akhir ini, lagi seneng apa?" (saran praktis)
 - [x] Mau dia terbuka sama kamu? Cerita duluan, lalu gantian — EP20, lihat `EP20_cerita-duluan.md` (Sprecher dkk. 2013: saling bercerita bikin lebih suka dibanding satu arah)
 - [ ] Naik KRL, coba sapa sebelahmu (Epley & Schroeder 2014: ngobrol dengan orang asing bikin perjalanan lebih menyenangkan dari yang diduga)
 - [x] Pengen muji tapi gengsi? Bilang aja — EP22, lihat `EP22_puji-aja.md` (Zhao & Epley 2021: kita meremehkan seberapa senang orang dipuji)
@@ -163,7 +163,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
   - "Minta tolong lewat chat, kok dicuekin?" + Roghanizad & Bohns 2017 (*JESP*: minta langsung ±34× lebih banyak yang mau dibanding lewat email ke orang asing; kita mengira chat sama ampuhnya) + kalimat "Boleh minta tolong sebentar?" langsung
   - "Umur segini, kok belum jadi apa-apa?" + Quoidbach, Gilbert & Wilson 2013 (*Science*, >19.000 orang 18–68 th: semua umur meremehkan seberapa banyak dirinya bakal berubah, end of history illusion; jujur: data laporan diri) + lega + "umur kamu berapa?"
   - "Naik KRL, kok semua diem-dieman?" + Epley & Schroeder 2014 (*JEP: General*: penumpang kereta yang ngobrol dengan orang asing perjalanannya lebih menyenangkan dari dugaan; kita mengira orang sebelah nggak mau ngobrol) — seri ngobrol
-  - "Hening pas ngobrol, kok langsung panik?" + Koudenburg, Postmes & Gordijn 2011 (*JESP*: jeda ±4 detik bikin merasa ditolak) + pertanyaan penyelamat disensor — seri kafe
+  - [x] (EP59) "Hening pas ngobrol, kok langsung panik?" + Koudenburg, Postmes & Gordijn 2011 (*JESP*: jeda ±4 detik bikin merasa ditolak) + pertanyaan penyelamat disensor — seri kafe
 - [ ] Usulan 22 Nov 2026 (setelah EP53, rumus yang terbukti: trik + kalimat disensor + tokoh):
   - [x] (EP57, lihat `EP57_tidur-siang.md`) **(rekomendasi)** "Ngantuk siang? Jangan tidur 1 jam. Coba 10 menit." + Brooks & Lack 2006 (*Sleep* 29(6), 24 orang kurang tidur: tidur siang 10 menit langsung segar ±2,5 jam; 30 menit bikin pusing dulu/sleep inertia; 5 menit hampir nggak ngaruh) + kalimat disensor "Pasang alarm 10 menit." — rumus EP13/EP53, kategori tidur (EP13 11,8K)
   - "Ganti pacar, kok tipenya sama terus?" + Park & MacDonald 2019 (*PNAS*, 332 orang dari panel 9 tahun di Jerman: kepribadian pacar baru mirip mantan menurut laporan pasangan itu sendiri) + lega: pelajaran hubungan lama bisa dibawa + "kirim ke temanmu yang mantannya mirip semua"
@@ -173,7 +173,7 @@ Situasi tegang yang umum + satu kalimat/tindakan yang bisa langsung dicoba + tok
 - [ ] Usulan 16–17 Nov 2026 (fokus viral, data akun: kafe + kalimat, kalimat disensor, pertanyaan komentar):
   - [x] (EP47) "Ngomongin orang, kok bikin cepat akrab?" + Bosson dkk. 2006 + Weaver & Bosson 2011; penutup "musuh bersama nggak harus orang" + "kirim ke partner ghibah-mu"
   - [x] (EP48, lihat `EP48_makasih-guru.md`) Hari Guru (upload 24–25 Nov): "Guru favoritmu, kok nggak pernah dikasih tahu?" + Kumar & Epley 2018 (Psychological Science: penerima surat terima kasih lebih senang & tidak secanggung dugaan pengirim) + kalimat disensor "Bu, makasih ya. Aku masih ingat waktu Ibu…" + "tag gurumu"
-  - "Hening 4 detik pas ngobrol, kok panik?" + Koudenburg, Postmes & Gordijn 2011 (JESP) + pertanyaan penyelamat disensor (seri ngobrol kafe)
+  - [x] (EP59) "Hening 4 detik pas ngobrol, kok panik?" + Koudenburg, Postmes & Gordijn 2011 (JESP) + pertanyaan penyelamat disensor (seri ngobrol kafe)
   - Musim UAS (awal Des): "Belajar semalaman, kok besoknya lupa?" + Roediger & Karpicke 2006 (tes diri > baca ulang)
   - "Mau jujur, kok takut kelihatan lemah?" + Bruk, Scholl & Bless 2018 (beautiful mess effect; sebagian besar skenario bayangan)
   - "Ganti pacar, kok tipenya sama terus?" + Park & MacDonald 2019 (PNAS)

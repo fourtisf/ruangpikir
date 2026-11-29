@@ -14,5 +14,5 @@ TEXTS = [
     'Kirim ke temanmu yang paling takut hening pas ngobrol.',
     'Follow Ruang Pikir, biar makin kenal isi kepalamu.',
 ]
-ANCHORS = [0.15, 4.97, 9.27, 13.9, 18.47, 23.51, 29.09, 32.6, 36.6]
+ANCHORS = [0.15, 7.07, 11.94, 15.99, 20.32, 26.1, 31.47, 33.63, 36.6]
 LINES = list(zip(ANCHORS, TEXTS))
