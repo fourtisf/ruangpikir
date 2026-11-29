@@ -68,6 +68,7 @@ export GEMINI_API_KEY=...            # hanya kalau mau generate suara baru
 ./ep57_tidur-siang/build.sh          # -> ep57_tidur-siang/ruang-pikir-ep57.mp4
 ./ep58_kapan-nikah/build.sh          # -> ep58_kapan-nikah/ruang-pikir-ep58.mp4
 ./ep59_hening-ngobrol/build.sh       # -> ep59_hening-ngobrol/ruang-pikir-ep59.mp4
+./ep60_maaf-hujan/build.sh           # -> ep60_maaf-hujan/ruang-pikir-ep60.mp4
 ```
 Suara sudah tersimpan di `vo/`. Tambah `--voice` untuk membuat ulang suaranya.
 
@@ -141,3 +142,4 @@ whoosh, swish, zoom, plop, pop, tick, chop, crack, fizz, fizz_soft, rise, sting,
 EP57 (tidur siang, "kantor siang + kapsul tidur kaca"): `desk()`, `drowsy_hero()`, `dizzy()`, `nap_pod()`, `wall_clock_ang()`; waktu adegan memakai daftar `AN`. Kunci Gemini lewat network secret (header `x-goog-api-key`); `gemini_tts.py` EP57 memakai nilai pengganti `DISUNTIK-OLEH-PROXY` kalau `.env` tidak ada.
 EP58 (kapan nikah, "meja makan keluarga + pertanyaan yang jatuh"): `dining_table()`, `fall_block()` (balok kata jatuh & memantul; mulai di waktu negatif supaya sudah terlihat di frame 0), `tense_label()`.
 EP59 (hening pas ngobrol, "kafe malam + aliran obrolan"): `flow_ribbon()` (pita cahaya obrolan di antara dua kepala, bisa putus/meredup lewat `broken`, tinggi lewat `lift`), `countdown()` (angka 3D hitungan mundur + cincin waktu, hook sejak frame 0), `video_screen()` (layar video obrolan + garis waktu dengan bagian hening disorot), `cafe_pair()`.
+EP60 (maaf soal hujan, "stasiun malam hujan"): `station_bg()` (peron + atap lampu, pilar, kereta lewat `train`, lantai basah, riak genangan, papan `sign`), `rain()` (garis hujan miring, bukan titik), `umb_hero()` (payung digambar di belakang tokoh supaya gagangnya tidak menutupi wajah), `wet_hero()`, `crowd65()` (kerumunan 65 orang, `lit` = jumlah yang menyala), `fly_chip()`; jeda antarbaris 0,30 di `base.py` + `tighten.py 0.16` supaya ≤ 55 dtk. `glass_heart()` menampilkan persen di labelnya: pakai `label=None` kalau angkanya tidak dari riset.
